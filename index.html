@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meme Gallery 😎</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo-title">
+      <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Meme Logo" class="logo" />
+      <h1>Meme Gallery</h1>
+    </div>
+    <p>Laugh, Like & Save Your Favourite Memes 😂</p>
+    <div class="header-actions">
+      <button id="themeToggle">🌙 Toggle Theme</button>
+      <button id="uploadToggle">📤 Upload Meme</button>
+    </div>
+  </header>
+
+  <!-- Upload Portal -->
+  <section id="uploadPortal" class="upload-portal hidden">
+    <h2>📤 Upload Your Meme 😎</h2>
+    <input type="file" id="memeFile" accept="image/*" />
+    <input type="text" id="memeCaption" placeholder="Enter caption..." />
+    <button id="uploadBtn">Upload Meme</button>
+  </section>
+
+  <!-- Meme Gallery -->
+  <main class="gallery" id="memeGallery"></main>
+
+  <!-- Action Buttons -->
+  <div class="actions">
+    <button id="likedMemesBtn">❤️ View Liked Memes</button>
+    <button id="savedMemesBtn">💾 View Saved Memes</button>
+  </div>
+
+  <!-- Liked Memes -->
+  <section id="likedSection" class="collapsible">
+    <h2>❤️ Your Liked Memes</h2>
+    <div id="likedMemesGallery" class="gallery"></div>
+  </section>
+
+  <!-- Saved Memes -->
+  <section id="savedSection" class="collapsible">
+    <h2>💾 Your Saved Memes</h2>
+    <div id="savedMemesGallery" class="gallery"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Meme Gallery. All rights reserved.</p>
+    <p>Built with ❤️ by Meme Lovers.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

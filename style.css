@@ -1,0 +1,167 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  color: #333;
+  background: #fafafa;
+  text-align: center;
+  transition: background 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+}
+
+header {
+  background: white;
+  padding: 15px 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+header h1 {
+  color: #ff4081;
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.header-actions {
+  margin-top: 10px;
+}
+
+button {
+  cursor: pointer;
+}
+
+#themeToggle, #uploadToggle {
+  background: #ff4081;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  margin: 5px;
+  transition: background 0.3s;
+}
+
+#themeToggle:hover, #uploadToggle:hover {
+  background: #e73370;
+}
+
+/* ---------- Upload Portal ---------- */
+.upload-portal {
+  background: white;
+  border: 2px dashed #ff4081;
+  border-radius: 12px;
+  padding: 20px;
+  width: 90%;
+  max-width: 400px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.upload-portal input, .upload-portal button {
+  width: 100%;
+  max-width: 350px;
+}
+
+.upload-portal.hidden {
+  display: none;
+}
+
+/* ---------- Gallery ---------- */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  justify-items: center;
+}
+
+.meme {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.meme:hover {
+  transform: translateY(-5px);
+}
+
+.meme img {
+  width: 100%;
+  height: auto; /* 👈 Fix: no cropping */
+  object-fit: contain; /* keep full image visible */
+  background: #000;
+}
+
+.caption {
+  padding: 10px;
+  font-size: 1rem;
+  color: #444;
+}
+
+/* ---------- Meme Buttons ---------- */
+.like-btn, .save-btn, .delete-btn {
+  border: none;
+  background: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+  margin: 5px;
+  transition: transform 0.2s;
+}
+
+.like-btn:hover, .save-btn:hover, .delete-btn:hover {
+  transform: scale(1.2);
+}
+
+.liked { color: red; }
+.saved { color: green; }
+.delete-btn { color: #ff0000; }
+
+/* ---------- Sections ---------- */
+.collapsible {
+  background: #fff;
+  border-radius: 10px;
+  margin: 20px auto;
+  width: 95%;
+  padding: 15px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: #fff;
+  color: #777;
+  padding: 15px;
+  border-top: 1px solid #eee;
+  margin-top: 40px;
+}
+
+/* ---------- Dark Mode ---------- */
+body.dark-mode {
+  background: #121212;
+  color: #eee;
+}
+
+body.dark-mode header, body.dark-mode footer, body.dark-mode .upload-portal, body.dark-mode .meme {
+  background: #1f1f1f;
+  color: #fff;
+}
